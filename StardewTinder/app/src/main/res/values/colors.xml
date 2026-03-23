@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="btn_color">#FF6666</color>
+    <color name="piel">#FFCC66</color>
+    <color name="amarillo">#FFFF00</color>
+    <color name="crema">#CC9966</color>
+    <color name="ocre">#CC9900</color>
+    <color name="rojo">#DD0000</color>
+    <color name="vino">#990000</color>
+    <color name="cyan">#66FFFF</color>
+    <color name="verde">#00FF99</color>
+    <color name="verdeOsc">#005500</color>
+    <color name="rosa">#FFCCCC</color>
+    <color name="morado">#CCCCFF</color>
+    <color name="azul">#00CCCC</color>
+
+</resources>
